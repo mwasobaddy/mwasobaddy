@@ -25,7 +25,7 @@ I am a full-stack software engineer in Nairobi with three years of experience. I
 
 - **MaliManager**: multi-tenant property, unit and land management for Kenyan landlords and agencies. Pilot in January 2027. [Case study](https://github.com/mwasobaddy/selected-work/blob/main/case-studies/mali-manager.md)
 - **KeNHAVATE**: KeNHA's first innovation platform, built and launched solo. 100+ registered users, 15 reviewed ideas and one challenge with 10+ participants. Rebuilt in Laravel and React.
-- **Cadebeck HRM**: live HR, attendance and payroll platform for small and mid-sized organisations. [cadebeckhr.com](https://www.cadebeckhr.com)
+- **Cadebeck HRM**: live HR, attendance and payroll platform for small and mid-sized organisations. [cadebeckhr.com](https://www.cadebeckhr.com) · [Case study](https://github.com/mwasobaddy/selected-work/blob/main/case-studies/cadebeck.md)
 - **Imarisha Dada**: live charity platform for girls in Kibera. [imarishadada.org](https://www.imarishadada.org) · [Case study](https://github.com/mwasobaddy/selected-work/blob/main/case-studies/imarisha-dada.md)
 - **Pelek Properties**: property website and management platform for a Nairobi agency, covering 150+ active listings.
 - **Invoice Manager**: full-stack invoicing and budget tracking with Next.js, Prisma and PostgreSQL. [Live app](https://invoice-app-omega-ten.vercel.app)
