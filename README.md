@@ -22,6 +22,10 @@ I work mainly in Laravel, React and TypeScript, and I take products from require
 
 PHP, Laravel, React, TypeScript, JavaScript, Vue.js, Next.js, React Native, Node.js, MySQL, PostgreSQL, MongoDB, Tailwind CSS, Livewire, M-Pesa, Stripe, PayPal, Linux, n8n.
 
+## Case studies
+
+[Selected work](https://github.com/mwasobaddy/selected-work): screenshots, architecture and technical notes for MaliManager and Imarisha Dada. The source for both is private.
+
 ## Contact
 
 - Email: kelvinramsiel@gmail.com
