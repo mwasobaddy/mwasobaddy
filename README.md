@@ -1,16 +1,30 @@
-## Hi there 👋
+# Kelvin Mwangi Wanjohi
 
-<!--
-**mwasobaddy/mwasobaddy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack Software Engineer in Nairobi, Kenya. I build business systems that have to work in production: HR platforms, property management tools, and payment flows.
 
-Here are some ideas to get you started:
+I work mainly in Laravel, React and TypeScript, and I take products from requirements and database design through to deployment and support.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I am working on
+
+- **MaliManager** — a multi-tenant property, unit and land management SaaS for Kenyan landlords and agencies. Pilot planned for January.
+- **Xeraki** — a product engineering studio for web platforms, integrations and infrastructure.
+
+## Selected work
+
+- **KeNHAVATE** — KeNHA's first innovation platform, built and launched as a solo developer. 100+ registered users, 15 reviewed ideas and one challenge with 10+ participants. Rebuilt in Laravel and React.
+- **Cadebeck HRM** — live HR system with a REST API and React front end. [cadebeckhr.com](https://www.cadebeckhr.com)
+- **Pelek Properties** — property management platform managing 150+ active listings.
+- **Imarisha Dada** — live charity platform for girls in Kibera. [imarishadada.org](https://www.imarishadada.org)
+- **SIGHT Lab** — privacy-first research PWA built with Next.js and TypeScript. [sight-app.vercel.app](https://sight-app.vercel.app)
+
+## Stack
+
+PHP, Laravel, React, TypeScript, JavaScript, Vue.js, Next.js, React Native, Node.js, MySQL, PostgreSQL, MongoDB, Tailwind CSS, Livewire, M-Pesa, Stripe, PayPal, Linux, n8n.
+
+## Contact
+
+- Email: kelvinramsiel@gmail.com
+- LinkedIn: [linkedin.com/in/kelvin-mwangi-wanjohi](https://www.linkedin.com/in/kelvin-mwangi-wanjohi)
+- Studio: [xeraki-studio.vercel.app](https://xeraki-studio.vercel.app)
+
+Open to full-time software engineering roles in Nairobi or remote.
