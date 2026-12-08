@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="170" viewBox="0 0 380 170" role="img" aria-labelledby="title">
+  <title id="title">FOR ENGINEERS: The receipts</title>
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#1F2937" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <rect x="1" y="1" width="378" height="168" rx="14" fill="#ECFEFF" stroke="#99F6E4" stroke-width="2"/>
+    <path d="M340 170 L380 170 L380 130 Z" fill="#0F766E" opacity="0.30"/>
+    <rect x="156" y="4" width="68" height="18" rx="3" fill="#FFFFFF" opacity="0.55" transform="rotate(-3 190 13)"/>
+    <text x="24" y="38" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#0F766E">FOR ENGINEERS</text>
+    <text x="24" y="82" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="800" fill="#1F2937">The receipts</text>
+    <text x="24" y="112" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#6B7280">Case studies, code, decisions.</text>
+    <g stroke="#0F766E" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="296" y="30" width="50" height="42" rx="6"/>
+      <path d="M306 42 l8 7 -8 7 M320 56 h10"/>
+      <path d="M300 142 h30 m-9 -9 l9 9 -9 9"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Kelvin Mwangi Wanjohi</title>
+  <desc id="desc">Full-stack software engineer in Nairobi, Kenya. Open to full-time roles.</desc>
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="2" fill="#D8C9B5" opacity="0.6"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#1F2937" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="#F7F1E8"/>
+  <rect x="1" y="1" width="1198" height="358" rx="23" fill="none" stroke="#E7DAC7" stroke-width="2"/>
+  <rect x="760" y="18" width="400" height="120" fill="url(#dots)" opacity="0.7"/>
+  <circle cx="1110" cy="310" r="62" fill="#F97316" opacity="0.14"/>
+  <path d="M660 315 C 700 270, 735 350, 775 305" stroke="#0F766E" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.35"/>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <circle cx="60" cy="54" r="4" fill="#F97316"/>
+    <text x="74" y="59" font-size="12" font-weight="700" letter-spacing="3" fill="#0F766E">NAIROBI / KENYA / UTC+3</text>
+    <text x="64" y="152" font-size="88" font-weight="800" letter-spacing="-3" fill="#1F2937">KELVIN</text>
+    <text x="70" y="194" font-size="26" font-weight="600" letter-spacing="5" fill="#6B7280">MWANGI WANJOHI</text>
+    <text x="70" y="246" font-size="20" fill="#1F2937">I build the unglamorous software</text>
+    <text x="70" y="274" font-size="20" fill="#1F2937">that businesses actually run on.</text>
+    <rect x="70" y="302" width="276" height="30" rx="15" fill="#DCFCE7"/>
+    <circle cx="88" cy="317" r="4" fill="#16A34A"/>
+    <text x="100" y="322" font-size="12" font-weight="700" letter-spacing="1" fill="#166534">OPEN TO FULL-TIME ROLES</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="700" y="55" width="430" height="250" rx="18" fill="#1F2937"/>
+    <path d="M700 73 a18 18 0 0 1 18 -18 h394 a18 18 0 0 1 18 18 v16 h-430 z" fill="#111827"/>
+    <circle cx="724" cy="72" r="5" fill="#F97316"/>
+    <circle cx="742" cy="72" r="5" fill="#FBBF24"/>
+    <circle cx="760" cy="72" r="5" fill="#2DD4BF"/>
+    <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace">
+      <text x="728" y="122" font-size="14" fill="#94A3B8">$ whoami</text>
+      <text x="728" y="148" font-size="16" fill="#F8FAFC">full-stack engineer</text>
+      <text x="728" y="184" font-size="14" fill="#94A3B8">$ building</text>
+      <text x="728" y="210" font-size="16" fill="#F8FAFC">MaliManager</text>
+      <text x="728" y="246" font-size="14" fill="#94A3B8">$ status</text>
+      <text x="728" y="272" font-size="16" fill="#F8FAFC">shipping + testing</text>
+    </g>
+    <rect x="918" y="258" width="9" height="18" fill="#FBBF24">
+      <animate attributeName="opacity" values="1;1;0;0;1" dur="1.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
